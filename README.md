@@ -85,16 +85,13 @@ I also work on data analysis, forecasting, classification, and recommendation pr
 
 ## 📊 GitHub at a glance
 
-<div align="center">
+No third-party stats-image service needed—these links take you straight to the live GitHub pages for my work and activity.
 
-<a href="https://github.com/gandharvk422">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gandharvk422&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="Gandharv's GitHub stats" />
-</a>
-<a href="https://github.com/gandharvk422">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gandharvk422&layout=compact&hide_border=true&theme=tokyonight" alt="Most-used languages on GitHub" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/gandharvk422?tab=repositories">📦 Browse my repositories</a> ·
+  <a href="https://github.com/gandharvk422?tab=overview">🗓️ View my contribution activity</a> ·
+  <a href="https://github.com/gandharvk422?tab=stars">⭐ See my stars</a>
+</p>
 
 ## 🤝 Let's connect
 
